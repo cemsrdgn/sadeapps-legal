@@ -16,7 +16,7 @@
       </nav>
       <h1>Gizlilik Politikası</h1>
       <p class="lead">Bu Gizlilik Politikası, Denkleşelim uygulamasını kullandığınızda bilgilerinizin nasıl işlendiğini açıklamaktadır.</p>
-      <p class="meta">Son güncelleme: 30 Haziran 2026</p>
+      <p class="meta">Son güncelleme: 1 Ocak 2027</p>
     </header>
 
     <section>
@@ -31,8 +31,8 @@
 
     <section>
       <h2>Anonim Kimlik Doğrulama</h2>
-      <p>Denkleşelim, e-posta adresi veya şifre ile kayıt gerektirmez. Uygulamayı ilk açtığınızda, Supabase Auth kullanılarak otomatik olarak anonim bir hesap oluşturulur. Bu hesap cihazınıza bağlıdır ve kişisel olarak tanımlanabilir bilgi paylaşmadan tüm uygulama özelliklerini kullanmanızı sağlar.</p>
-      <p>Uygulama içinde görünen ad veya IBAN numarası sağlamayı tercih ederseniz, bu bilgiler veritabanımızda saklanır ve katıldığınız odaların diğer üyeleriyle paylaşılır.</p>
+      <p>Denkleşelim, e-posta adresi veya şifre ile kayıt gerektirmez. Uygulamayı ilk açtığınızda, Supabase Auth kullanılarak otomatik olarak anonim bir hesap oluşturulur. Bu hesap cihazınıza bağlıdır ve gerçek adınızı, telefon numaranızı veya e-posta adresinizi vermeden tüm uygulama özelliklerini kullanmanızı sağlar.</p>
+      <p>Uygulama içinde görünen ad veya IBAN numarası sağlamayı tercih ederseniz, bu bilgiler veritabanımızda saklanır; katıldığınız odaların diğer üyelerine ve uygulamada eklediğiniz arkadaşlarınıza gösterilir.</p>
     </section>
 
     <section>
@@ -40,15 +40,19 @@
       <h3>Sizin Sağladığınız Bilgiler</h3>
       <ul>
         <li><strong>Görünen ad:</strong> Diğer kullanıcılara gösterilmek üzere seçtiğiniz bir isim. İstediğiniz herhangi bir isim ya da takma ad kullanabilirsiniz.</li>
-        <li><strong>IBAN (isteğe bağlı):</strong> Ödeme kolaylığı için IBAN numaranızı eklemek isterseniz, bu bilgi saklanır ve oda üyelerine gösterilebilir. Görünürlüğü "Odalarda IBAN'ımı göster" ayarından kontrol edebilirsiniz.</li>
+        <li><strong>IBAN (isteğe bağlı):</strong> Ödeme kolaylığı için IBAN numaranızı eklemek isterseniz, bu bilgi saklanır ve oda üyeleriniz ile arkadaşlarınıza gösterilir. Gösterim varsayılan olarak açıktır; profilinizdeki "IBAN'ı odalarda göster" ayarından kapatabilir veya IBAN'ınızı istediğiniz zaman silebilirsiniz.</li>
         <li><strong>Harcama verileri:</strong> Eklediğiniz harcamaların başlıkları, tutarları, tarihleri, kategorileri ve bölüşüm bilgileri.</li>
         <li><strong>Fiş fotoğrafları (isteğe bağlı):</strong> Bir harcamaya fiş fotoğrafı eklerseniz, görsel güvenli bulut depolamaya (Supabase Storage) yüklenir.</li>
+        <li><strong>Oda ve arkadaşlık bilgileri:</strong> Oluşturduğunuz odaların adları, oda üyelikleriniz, ödeme kayıtları ve arkadaşlık davetleriniz.</li>
+        <li><strong>İletişim formu (isteğe bağlı):</strong> Uygulamadaki formdan bize yazarsanız seçtiğiniz konu, mesajınız, anonim kullanıcı kimliğiniz ve yazmayı tercih ederseniz e-posta adresiniz.</li>
       </ul>
 
       <h3>Otomatik Olarak Toplanan Bilgiler</h3>
       <ul>
         <li><strong>Anonim kullanıcı kimliği:</strong> Anonim oturumunuzu tanımlamak için Supabase Auth tarafından oluşturulan rastgele bir UUID.</li>
-        <li><strong>Cihaz push token'ı (FCM):</strong> Bildirim iznini onaylarsanız, harcama bildirimleri, denkleşme hatırlatmaları ve arkadaş davetleri gibi anlık bildirimler göndermek için cihazınızın Firebase Cloud Messaging (FCM) token'ı saklanır. Bildirimleri uygulama ayarlarından istediğiniz zaman devre dışı bırakabilirsiniz.</li>
+        <li><strong>Cihaz push token'ı (FCM):</strong> Bildirim iznini onaylarsanız, harcama bildirimleri, denkleşme hatırlatmaları ve arkadaş davetleri gibi anlık bildirimler göndermek için cihazınızın Firebase Cloud Messaging (FCM) token'ı, cihaz platformu ve uygulamanın ürettiği rastgele bir kurulum kimliği saklanır. Bildirimleri uygulama ayarlarından istediğiniz zaman devre dışı bırakabilirsiniz.</li>
+        <li><strong>Kilitlenme ve hata raporları:</strong> Uygulama çöktüğünde veya hata verdiğinde Firebase Crashlytics; hata kaydını, uygulamanın o anki durumunu, cihaz modeli ve işletim sistemi sürümü gibi teknik bilgileri ve rastgele bir kurulum kimliğini alır.</li>
+        <li><strong>Reklam verileri:</strong> Google AdMob; IP adresinizi (yaklaşık konum tahmini için), reklam kimliği gibi cihaz kimliklerini, uygulama açma ve dokunma gibi etkileşimleri ve performans bilgilerini toplar.</li>
       </ul>
     </section>
 
@@ -59,6 +63,9 @@
         <li>Bildirim iznini onayladıysanız, harcamalar, denkleşmeler ve arkadaş davetleri hakkında anlık bildirim göndermek için.</li>
         <li>Paylaşılan oda üyelerinin görünen adınızı, avatarınızı ve isteğe bağlı olarak IBAN'ınızı görmesine olanak tanımak için.</li>
         <li>Oda üyeleri arasındaki borç bakiyelerini hesaplamak ve göstermek için.</li>
+        <li>Uygulamadaki hataları bulup düzeltmek için.</li>
+        <li>Uygulamayı ücretsiz sunabilmek amacıyla reklam göstermek için.</li>
+        <li>Bize yazdığınızda size yanıt verebilmek için.</li>
       </ul>
     </section>
 
@@ -67,20 +74,42 @@
       <p>Denkleşelim aşağıdaki üçüncü taraf hizmetleri kullanmaktadır:</p>
       <ul>
         <li><strong>Supabase</strong> — Veritabanı, kimlik doğrulama ve dosya depolama. Veriler Supabase tarafından yönetilen altyapıda saklanır. Bkz. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Gizlilik Politikası</a>.</li>
-        <li><strong>Firebase Cloud Messaging (FCM)</strong> — Google tarafından sağlanan anlık bildirim servisi. Bkz. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik Politikası</a>.</li>
+        <li><strong>Firebase Cloud Messaging (FCM)</strong> — Google tarafından sağlanan anlık bildirim servisi. Bkz. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik Politikası</a>. Bildirimin metni (örneğin oda adı, görünen ad veya borç tutarı) bu servis üzerinden iletilir.</li>
+        <li><strong>Firebase Crashlytics</strong> — Google tarafından sağlanan hata raporlama servisi. Bkz. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik Politikası</a>.</li>
+        <li><strong>Google AdMob</strong> — Uygulama içi reklamlar. Bkz. <a href="https://policies.google.com/technologies/partner-sites?hl=tr" target="_blank" rel="noopener">Google, iş ortaklarının uygulamalarındaki verileri nasıl kullanır</a>.</li>
+        <li><strong>Google Play Faturalandırma</strong> — Uygulama içi satın alma. Bkz. <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener">Google Gizlilik Politikası</a>.</li>
+        <li><strong>GitHub Pages</strong> — Davet linklerinin açıldığı bu web sitesini barındırır ve ziyaret sırasında IP adresinizi işleyebilir. Bkz. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Gizlilik Bildirimi</a>.</li>
       </ul>
     </section>
 
     <section>
+      <h2>Reklamlar</h2>
+      <p>Denkleşelim'de Google AdMob tam ekran reklamları gösterilir. AdMob yukarıdaki reklam verilerini reklam sunmak, reklam performansını ölçmek ve sahteciliği önlemek için kullanır. <strong>IBAN'ınızı, harcamalarınızı, fiş fotoğraflarınızı ve oda bilgilerinizi AdMob ile paylaşmayız.</strong></p>
+      <p>Android cihazınızın ayarlarındaki Gizlilik ve Reklamlar bölümünden reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.</p>
+    </section>
+
+    <section>
+      <h2>Satın Almalar</h2>
+      <p>Reklamları kaldırmak için isteğe bağlı, tek seferlik bir satın alma sunulur. Ödemeyi Google Play işler; kart bilgileriniz bize ulaşmaz. Satın alma durumunuz yalnızca cihazınızda saklanır ve Google Play hesabınız üzerinden geri yüklenir. Satın alma sonrasında reklam gösterilmez, ancak reklam bileşeni uygulamada kalır ve yukarıdaki teknik verileri işlemeye devam edebilir.</p>
+    </section>
+
+    <section>
       <h2>Veri Paylaşımı</h2>
-      <p>Kişisel bilgilerinizi satmıyoruz. Harcama verileriniz, görünen adınız ve IBAN'ınız (sağlanmış ve görünür ise) yalnızca açıkça katıldığınız odaların diğer üyeleriyle paylaşılır.</p>
+      <p>Kişisel bilgilerinizi satmıyoruz. Harcama verileriniz, görünen adınız ve IBAN'ınız (sağlanmış ve görünür ise) yalnızca katıldığınız odaların diğer üyeleri ve uygulamadaki arkadaşlarınızla paylaşılır. Harcama ayrıntılarınız arkadaşlarınıza değil, yalnızca ilgili odanın üyelerine açıktır.</p>
+      <p>Reklam verileri, yukarıda açıklandığı gibi Google AdMob tarafından toplanır. Diğer hizmet sağlayıcılar verileri bizim adımıza, uygulamayı çalıştırmak için işler. Bu sağlayıcıların sunucuları Türkiye dışında bulunabilir.</p>
+      <p>Davet linkleri oda kodunuzu veya kullanıcı kimliğinizi içerir. Oda linkine sahip olan herkes odaya katılabilir; linki yalnızca güvendiğiniz kişilerle paylaşın.</p>
       <p>Push token'ınız yalnızca bildirim göndermek amacıyla kullanılır; teslimat amacıyla FCM dışında üçüncü taraflarla paylaşılmaz.</p>
     </section>
 
     <section>
       <h2>Veri Saklama ve Silme</h2>
-      <p>Verileriniz anonim hesabınız var olduğu sürece saklanır. E-posta tabanlı bir hesap olmadığından, silme işlemi cihazınızdaki uygulama verilerini sıfırlayarak veya bizimle iletişime geçilerek gerçekleştirilir.</p>
-      <p>Verilerinizin sunucularımızdan silinmesini istiyorsanız lütfen <a href="mailto:sadeapps.help@gmail.com">sadeapps.help@gmail.com</a> adresine yazın; verilerinizi derhal kaldıracağız.</p>
+      <p>Verileriniz anonim hesabınız var olduğu sürece saklanır. E-posta tabanlı bir hesap olmadığından, cihazınızdaki uygulama verilerini temizlemek yalnızca cihazdaki oturumunuzu kaldırır; sunucudaki verileriniz silinmez.</p>
+      <p>Verilerinizin sunucularımızdan silinmesini istiyorsanız lütfen <a href="mailto:sadeapps.help@gmail.com">sadeapps.help@gmail.com</a> adresine yazın; talebinizi 14 gün içinde işleme alırız. Ayrıntılar: <a href="data-deletion-tr.html">Veri Silme</a>.</p>
+    </section>
+
+    <section>
+      <h2>Haklarınız</h2>
+      <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini veya silinmesini talep etme ve işlenmesine itiraz etme haklarına sahipsiniz. Talepleriniz için aşağıdaki iletişim adresine yazabilirsiniz.</p>
     </section>
 
     <section>
