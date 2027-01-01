@@ -146,11 +146,11 @@
 
       var appUrl;
       if (isAndroid) {
-        appUrl = 'intent://invite?uid=' + encodeURIComponent(uid) +
+        appUrl = 'intent://invite/?uid=' + encodeURIComponent(uid) +
           '#Intent;scheme=denkleselim;package=' + PACKAGE +
           ';S.browser_fallback_url=' + encodeURIComponent(fallbackUrl) + ';end';
       } else {
-        appUrl = 'denkleselim://invite?uid=' + encodeURIComponent(uid);
+        appUrl = 'denkleselim://invite/?uid=' + encodeURIComponent(uid);
       }
       openBtn.href = appUrl;
 

@@ -156,11 +156,11 @@
       var appUrl;
       if (isAndroid) {
         // Opens the app if installed, otherwise reloads this page with noapp=1.
-        appUrl = 'intent://room?code=' + encodeURIComponent(code) +
+        appUrl = 'intent://room/?code=' + encodeURIComponent(code) +
           '#Intent;scheme=denkleselim;package=' + PACKAGE +
           ';S.browser_fallback_url=' + encodeURIComponent(fallbackUrl) + ';end';
       } else {
-        appUrl = 'denkleselim://room?code=' + encodeURIComponent(code);
+        appUrl = 'denkleselim://room/?code=' + encodeURIComponent(code);
       }
       openBtn.href = appUrl;
 
